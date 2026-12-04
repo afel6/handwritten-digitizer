@@ -1,8 +1,8 @@
 # Handwritten Answer Digitizer
 
-Author: Abdalraouf Alkabir (2309015482)
+Built by Abdalraouf Alkabir
 
-SWE015 Use Case 1. A student writes the missing word of a cloze sentence into boxes. The app reads every
+A student writes the missing word of a cloze sentence into boxes. The app reads every
 box with a character CNN, then uses the sentence to correct misreads (0/O, 1/I, 5/S, ...) with an
 interpolated n-gram model or a BERT re-ranker. The answer reader runs on a laptop CPU and uses the
 INT8-quantized pipeline as the default.
